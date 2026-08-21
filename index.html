@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>植物大战僵尸 · 精简版</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="gameWrap">
+  <div id="hudBtns">
+    <button id="btnPause" title="暂停 (P)">⏸ 暂停</button>
+    <button id="btnMute" title="声音 (M)">🔊</button>
+  </div>
+  <canvas id="game" width="1000" height="600"></canvas>
+
+  <div id="startScreen" class="overlay">
+    <h1>植物大战僵尸</h1>
+    <h2>· 精简版 ·</h2>
+    <p class="intro">
+      阳光是货币：点击收集天上掉的阳光，向日葵也会产阳光。<br>
+      点击卡牌选择植物，再点击草坪格子种植。<br>
+      挡住三波僵尸的进攻即可获胜！僵尸进屋则失败。<br>
+      <span class="keys">快捷键：1-4 选卡 · Esc 取消 · P 暂停 · M 静音</span>
+    </p>
+    <button id="btnStart" class="bigBtn">开始游戏</button>
+    <p class="credit">单文件试水关卡 · 素材为程序化绘制的 PvZ 风格卡通</p>
+  </div>
+
+  <div id="endScreen" class="overlay hidden">
+    <h1 id="endTitle"></h1>
+    <p id="endDesc"></p>
+    <button id="btnRestart" class="bigBtn">再来一局</button>
+    <button id="btnMenu" class="bigBtn ghost">返回主菜单</button>
+  </div>
+
+  <div id="pauseScreen" class="overlay hidden">
+    <h1>已暂停</h1>
+    <button id="btnResume" class="bigBtn">继续游戏</button>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>

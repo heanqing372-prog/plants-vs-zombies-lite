@@ -1,0 +1,9 @@
+# OS / editor noise
+Thumbs.db
+.DS_Store
+*.log
+
+# Node
+node_modules/
+
+# Generated artifacts kept out of VCS? No - keep preview.png, assets are intentional.
